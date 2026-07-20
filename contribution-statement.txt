@@ -1,0 +1,17 @@
+**Contribution Statement**
+
+**Student 1**
+**Name:** Akayla Stewart
+**Student ID:** 20257062
+
+**Contribution:**
+Contributed to the planning, created the Home, About Us, and Events pages using HTML, assisted with testing the website, and helped review the navigation and overall website structure.
+
+**Student 2**
+**Name:** Abigail Samuel
+**Student ID:** 20257495
+
+**Contribution:**
+Contributed to the planning, created the Projects/Gallery and Contact pages, developed the CSS styling and JavaScript features, tested the website, and assisted with preparing the final project for submission.
+
+We confirm that both students contributed to the planning, development, testing, and completion of the Jamaica Community Development Association (JCDA) website.
